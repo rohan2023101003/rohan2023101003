@@ -20,7 +20,7 @@
 📫 **Let's Connect**  
 - **Email:** [rohankumar992p@gmail.com](mailto:rohankumar992p@gmail.com)  
 - **LinkedIn:** [Rohan Kumar](https://www.linkedin.com/in/rohan-kumar-a625632ba/)  
-- **Portfolio:** [Rohan's portfolio](https://rohan2023101003.github.io/Portfolio_website/)
+- **Portfolio:** [Rohan's portfolio](https://rohan2023101003.github.io/Static_portfolio/)
 
 ---
 
