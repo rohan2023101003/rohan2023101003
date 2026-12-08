@@ -1,7 +1,7 @@
 
   <div>
     <h2>👋 Hi there! I'm Rohan Kumar</h2>
-    <p>I'm a <strong>2nd-year Computer Science student at IIIT Hyderabad</strong> passionate about software development, system design, and exploring the intersection of technology and creativity. I enjoy building impactful projects, solving complex problems, and constantly learning new tools and technologies.</p>
+    <p>I'm a <strong>4th-year Computer Science student at IIIT Hyderabad</strong> passionate about software development, system design, and exploring the intersection of technology and creativity. I enjoy building impactful projects, solving complex problems, and constantly learning new tools and technologies.</p>
   </div>
 </div>
 
